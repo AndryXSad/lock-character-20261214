@@ -19,7 +19,8 @@ FIX drift:↑ref/LoRA,↓motion/CFG;outfit:repeat hex+neg;flicker:same seed,shor
 
 
 def main() -> None:
-    # The gate takes 1-1000 characters of UTF-8 text, not only whitespace.
+    # The gate takes 1-1000 characters of UTF-8 text, not only whitespace;
+    # this formula is 995 characters, verified before submission.
     assert 1 <= len(FORMULA) <= 1000 and FORMULA.strip()
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
